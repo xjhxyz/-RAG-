@@ -1,0 +1,12 @@
+server:
+  port: 8081
+
+ollama:
+  base-url: http://localhost:11434   # Ollama 默认地址
+  chat-model: qwen3:8b               # 改成你实际拉取的模型名
+  embedding-model: nomic-embed-text  # 向量化模型（ollama pull nomic-embed-text）
+
+rag:
+  docs-path: classpath:docs/         # 文档目录，把你的 txt/pdf 放这里
+  chunk-size: 500                    # 每段文字长度
+  chunk-overlap: 50                  # 段落重叠长度，保证上下文连贯
